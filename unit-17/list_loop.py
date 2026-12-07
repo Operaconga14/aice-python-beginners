@@ -1,7 +1,8 @@
 names = ["Joseph", "Amir", "Aice", "Python", "Beginners", "Course"]
+total = 0
 
 for name in names:
     print(f"Name: {name}")
-    total = len(names)
-
+    total += 1
+    
 print(f"Total: {total}")
