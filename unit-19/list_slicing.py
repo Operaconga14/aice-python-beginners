@@ -9,5 +9,7 @@ names[0:3]
 print(names[0:3])
 names[3:]
 print(names[3:])
+names[2:]
+print(names[2:])
 names.reverse()
 print(names)
