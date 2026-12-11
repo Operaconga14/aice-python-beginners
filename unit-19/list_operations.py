@@ -1,0 +1,15 @@
+cars = []
+print(cars)
+cars.append("Toyota")
+print(cars)
+cars.append("Honda")
+print(cars)
+cars.append("Benz")
+print(cars)
+cars.append("Lezux")
+print(cars)
+cars.insert(4, "Golf")
+print(cars)
+
+cars.pop(3)
+print(cars)
