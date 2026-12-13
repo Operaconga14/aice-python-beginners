@@ -21,7 +21,9 @@ for score in scores:
         print("Grade: F")
         failed += 1
         
-average = sum(scores) / len(scores)
-print(f"Average: {average}")
-print(f"Total Passed: {passed}")
-print(f"Total Failed: {failed}")
+        
+print(f"Sum: {len(scores)}")
+# average = sum(scores) / len(scores)
+# print(f"Average: {average}")
+# print(f"Total Passed: {passed}")
+# print(f"Total Failed: {failed}")

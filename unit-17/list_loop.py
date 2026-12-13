@@ -5,4 +5,5 @@ for name in names:
     print(f"Name: {name}")
     total += 1
     
+print(f"Total Names: {len(names)}")
 print(f"Total: {total}")
